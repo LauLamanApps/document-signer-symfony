@@ -18,7 +18,7 @@
         "laulamanapps/document-signer-validsign": "^2.0",
         "laulamanapps/document-signer-docusign": "^2.0",
         "symfony/translation": "^6.4 || ^7.1 || ^8.0",
-        "phpunit/phpunit": "^11.0",
+        "phpunit/phpunit": "^13.2",
         "spatie/browsershot": "^4.0 || ^5.0"
     },
     "suggest": {
