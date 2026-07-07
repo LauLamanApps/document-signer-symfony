@@ -1,0 +1,40 @@
+{
+    "name": "laulamanapps/document-signer-symfony",
+    "description": "Symfony bundle for the document signer SDK: configuration, a driver manager, and verified webhook routes for ValidSign and DocuSign.",
+    "type": "symfony-bundle",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.5",
+        "laulamanapps/document-signer-sdk": "^2.0",
+        "symfony/config": "^6.4 || ^7.1 || ^8.0",
+        "symfony/dependency-injection": "^6.4 || ^7.1 || ^8.0",
+        "symfony/http-foundation": "^6.4 || ^7.1 || ^8.0",
+        "symfony/http-kernel": "^6.4 || ^7.1 || ^8.0",
+        "symfony/routing": "^6.4 || ^7.1 || ^8.0",
+        "symfony/event-dispatcher": "^6.4 || ^7.1 || ^8.0",
+        "symfony/translation-contracts": "^3.0"
+    },
+    "require-dev": {
+        "laulamanapps/document-signer-validsign": "^2.0",
+        "laulamanapps/document-signer-docusign": "^2.0",
+        "symfony/translation": "^6.4 || ^7.1 || ^8.0",
+        "phpunit/phpunit": "^11.0",
+        "spatie/browsershot": "^4.0 || ^5.0"
+    },
+    "suggest": {
+        "laulamanapps/document-signer-validsign": "Required to use the ValidSign provider.",
+        "laulamanapps/document-signer-docusign": "Required to use the DocuSign provider.",
+        "spatie/browsershot": "Required for the default Browsershot PDF renderer."
+    },
+    "autoload": {
+        "psr-4": {
+            "LauLamanApps\\DocumentSigner\\Symfony\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LauLamanApps\\DocumentSigner\\Symfony\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable"
+}
