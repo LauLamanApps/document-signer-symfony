@@ -66,6 +66,9 @@ document_signer:
               user_id: '%env(DOCUSIGN_USER_ID)%'
               account_id: '%env(DOCUSIGN_ACCOUNT_ID)%'
               private_key_path: '%env(DOCUSIGN_PRIVATE_KEY_PATH)%'
+              # Optional: nudge every field's vertical placement (px, + = down).
+              # The driver already lands fields on their placeholder; default 0.
+              anchor_y_offset_pixels: '%env(int:default::DOCUSIGN_ANCHOR_Y_OFFSET_PIXELS)%'
           webhook:
               hmac_secret: '%env(DOCUSIGN_CONNECT_HMAC_SECRET)%'
 ```
